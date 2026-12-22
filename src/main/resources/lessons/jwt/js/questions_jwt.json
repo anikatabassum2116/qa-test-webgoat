@@ -1,0 +1,20 @@
+{
+  "questions": [
+    {
+      "text": "What is the result of the first code snippet?",
+      "solutions": [
+        "Throws an exception in line 12",
+        "Invoked the method removeAllUsers at line 7",
+        "Logs an error in line 9"
+      ]
+    },
+    {
+      "text": "What is the result of the second code snippet?",
+      "solutions": [
+        "Throws an exception in line 12",
+        "Invoked the method removeAllUsers at line 7",
+        "Logs an error in line 9"
+      ]
+    }
+  ]
+}

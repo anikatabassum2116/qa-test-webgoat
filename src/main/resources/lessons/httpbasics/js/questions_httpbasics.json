@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "text": "What does HTTP stand for?",
+      "solutions": [
+        "Host to terminal pipeline",
+        "Hyper text transfer protocol",
+        "High traffic transfer protocol",
+        "Hyperlink transfer program"
+      ]
+    },
+    {
+      "text": "What is the purpose of an HTTP status code?",
+      "solutions": [
+        "To assign a unique ID to each request",
+        "To identify wether the response was received by the client",
+        "To identify the status of a client's request",
+        "To encrypt the connection"
+      ]
+    },
+    {
+      "text": "What HTTP request method is commonly used to retrieve data from a server?",
+      "solutions": [
+        "GET",
+        "POST",
+        "FETCH",
+        "DELETE"
+      ]
+    },
+    {
+      "text": "True or false: every http request must have a body",
+      "solutions": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "text": "What is a role of a cookie in the HTTP protocol?",
+      "solutions": [
+        "To store information for advertisements and tracking",
+        "To store client data on the server for future use",
+        "To store state on a client's browser across multiple HTTP requests",
+        "To encrypt traffic between the client and server"
+      ]
+    },
+    {
+      "text": "Which technology does HTTPS use to verify a website's identity?",
+      "solutions": [
+        "DNS servers",
+        "Asymmetric encryption",
+        "User agents",
+        "Certificate authorities"
+      ]
+    },
+    {
+      "text": "Why is HTTPS preferred over HTTP",
+      "solutions": [
+        "Attackers cannot intercept and modify traffic sent with HTTPS",
+        "Search engines rank HTTPS websites higher",
+        "Attackers cannot tamper with traffic sent with HTTPS",
+        "All of the above"
+      ]
+    }
+  ]
+}

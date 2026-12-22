@@ -1,0 +1,7 @@
+= Post Quantum
+
+== Post-quantum cryptography
+
+A large enough quantum computer will break RSA and ECC, the asymmetric algorithms you saw on the previous pages. Encrypted traffic recorded today can be decrypted once that computer exists, so the move to new, quantum-safe algorithms has already started.
+
+Continue with the lesson link:start.mvc#lesson/PostQuantumMigrations.lesson[Post-Quantum Migrations] in this category. It explains what breaks, how to find the cryptography in your own systems, and how to sign with ML-DSA.

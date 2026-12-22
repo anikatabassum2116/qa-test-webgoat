@@ -1,0 +1,49 @@
+{
+  "questions": [
+    {
+      "text": "What is the difference between a prepared statement and a statement?",
+      "solutions": [
+        "Prepared statements are statements with hard-coded parameters.",
+        "Prepared statements are not stored in the database.",
+        "A statement is faster executes faster than a prepared statement.",
+        "A statement includes actual values, whereas a prepared statement uses placeholders."
+      ]
+    },
+    {
+      "text": "Which one of the following characters is a placeholder for variables?",
+      "solutions": [
+        "*",
+        "=",
+        "?",
+        "!"
+      ]
+    },
+    {
+      "text": "How can prepared statements be faster than statements?",
+      "solutions": [
+        "Prepared statements are not static, allowing them to be optimized more efficiently than regular statements.",
+        "Prepared statements are compiled once by the database management system and then reused with different inputs, reducing compilation overhead.",
+        "Since prepared statements are stored and wait for input, they improve performance significantly.",
+        "Oracle optimizes prepared statements, making them faster by minimizing the use of database resources."
+      ]
+    },
+    {
+      "text": "How do prepared statements help prevent SQL injection?",
+      "solutions": [
+        "Prepared statements have built-in mechanisms to distinguish between user input and SQL logic, preventing malicious manipulation.",
+        "Prepared statements use placeholders to enforce rules on allowed input, reducing the risk of SQL injection.",
+        "Placeholders prevent user input from being directly appended to the SQL query, ensuring a clear separation between code and data.",
+        "Prepared statements treat all user input as literal values, never mixing it with SQL commands."
+      ]
+    },
+    {
+      "text": "What happens if a person with malicious intent enters the following input into a registration form that uses a prepared statement? Input: Robert); DROP TABLE Students;--",
+      "solutions": [
+        "The Students table and all its data will be deleted.",
+        "The input deletes all students named Robert.",
+        "The database registers Robert and then deletes the table.",
+        "The database treats the entire input as a plain string: Robert); DROP TABLE Students;-- without executing it as SQL."
+      ]
+    }
+  ]
+}
